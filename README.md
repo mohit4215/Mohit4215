@@ -1,25 +1,11 @@
-# Hi, I'm Mohit Agarwal 👋
+## Mohit Agarwal
 
-**B.Tech IT, Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad — Class of 2029**
+Second-year B.Tech IT student at AKGEC, Ghaziabad. I build things, break them, fix them, and occasionally ship them.
 
-🌱 Campus Mantri at GeeksforGeeks (Jan–Jun 2027) · Unstop Campus Champion
-🛠️ MLOps & HR at Software on Service (SoS), AKGEC
-💻 Open source contributor — merged PRs in openMF/web-app
-📈 Interested in finance, AI/ML and building products students actually use
+Right now I am a Campus Mantri at GeeksforGeeks and a Campus Champion at Unstop. At my college society, Software on Service, I handle MLOps and HR — which mostly means models, people, and last-minute event chaos.
 
-## 🔭 Featured projects
-- [portfolio](https://github.com/Mohit4215/portfolio) — my personal portfolio site → [mohitagarwal-portfolio.vercel.app](https://mohitagarwal-portfolio.vercel.app/)
-- [wastechakra](https://github.com/Mohit4215/wastechakra) — waste management platform
-- [ai-resume-analysier](https://github.com/Mohit4215/ai-resume-analysier-) — AI-powered resume analysis
-- [HiTrade](https://github.com/Mohit4215/HiTrade) — trading/finance experiments
-- [virasat-ai](https://github.com/Mohit4215/virasat-ai) — AI heritage project
-- [studylens](https://github.com/Mohit4215/studylens) — study companion app
+I contribute to open source when I find a bug I actually understand (merged PRs in openMF/web-app). Lately I have been spending time on finance competitions and small AI tools for students.
 
-## 🧰 Tech I work with
-Python · TypeScript · JavaScript · React · Machine Learning · MLOps
+Things I have built are pinned below. My portfolio has the longer story: https://mohitagarwal-portfolio.vercel.app/
 
-## 📫 Connect with me
-- Portfolio: https://mohitagarwal-portfolio.vercel.app/
-- LinkedIn: https://www.linkedin.com/in/mohit-agarwal-48b59a259/
-
-⭐ Thanks for visiting — feel free to explore my repositories!
+Find me on LinkedIn: https://www.linkedin.com/in/mohit-agarwal-48b59a259/
