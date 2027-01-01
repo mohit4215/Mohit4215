@@ -9,3 +9,4 @@ I contribute to open source when I find a bug I actually understand (merged PRs 
 Things I have built are pinned below. My portfolio has the longer story: https://mohitagarwal-portfolio.vercel.app/
 
 Find me on LinkedIn: https://www.linkedin.com/in/mohit-agarwal-48b59a259/
+
